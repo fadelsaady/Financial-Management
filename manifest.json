@@ -1,6 +1,6 @@
 {
   "name": "Financial Management",
-  "short_name": "Financial",
+  "short_name": "Financial Management",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f8fafc",

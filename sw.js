@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fmdfr-v6-1-cache';
+const CACHE_NAME = 'fmdfr-v6-2-cache';
 const ASSETS = [
   './',
   './index.html',
