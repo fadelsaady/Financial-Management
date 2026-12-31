@@ -1,6 +1,6 @@
 {
-  "name": "Financial Management: Daily Financial Report",
-  "short_name": "Finance Report",
+  "name": "Financial Management",
+  "short_name": "Financial",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f8fafc",

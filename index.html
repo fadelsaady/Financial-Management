@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Financial Management: Daily Financial Report</title>
+  <title>Financial Management</title>
   <link rel="manifest" href="manifest.json" />
   <meta name="theme-color" content="#0f766e" />
   <link rel="apple-touch-icon" href="icon-512.png" />
@@ -1106,7 +1106,7 @@ function renderSaya() {
 function exportReportCSV() {
   const s = computeSummary();
   const rows = [
-    ['LAPORAN KEUANGAN PERIODIK - ' + getPeriodLabel(state.currentPeriod)],
+    ['Financial Management - ' + getPeriodLabel(state.currentPeriod)],
     ['Nama', state.profile.name, 'Umur', calcAge(state.profile.dob) + ' Tahun', 'Pekerjaan', state.profile.job],
     [],
     ['RINGKASAN TOTAL'],
@@ -1164,7 +1164,7 @@ function exportReportPDF(archiveIndex = null) {
   cont.innerHTML = `
     <div style="border-bottom:3px solid #0f766e;padding-bottom:12px;margin-bottom:16px;display:flex;justify-content:space-between;align-items:center;">
       <div>
-        <h1 style="margin:0;font-size:20px;color:#0f172a;">Financial Management: Daily Financial Report</h1>
+        <h1 style="margin:0;font-size:20px;color:#0f172a;">Financial Management</h1>
         <p style="margin:4px 0 0;font-size:12px;color:#475569;">Periode: <b>${escapeHtml(data.label)}</b> • ${escapeHtml(state.profile.name)} (${calcAge(state.profile.dob)} Thn - ${escapeHtml(state.profile.job)})</p>
       </div>
       <div style="background:#0f766e;color:#fff;padding:8px 14px;border-radius:10px;font-weight:800;font-size:18px;">F</div>
@@ -1471,7 +1471,7 @@ async function registerBiometric() {
     const cred = await navigator.credentials.create({
       publicKey: {
         challenge,
-        rp: { name: 'Financial Management: Daily Financial Report' },
+        rp: { name: 'Financial Management' },
         user: {
           id: userId,
           name: (state.profile && state.profile.name) || 'user@local',
